@@ -10,6 +10,6 @@ export function distanceKm(first, second) {
   return 2 * EARTH_RADIUS_KM * Math.asin(Math.sqrt(Math.min(1, a)));
 }
 
-export function pointsFor(distance, hintsUsed) {
-  return Math.round(MAX_POINTS * Math.exp(-distance / 500) * 0.8 ** hintsUsed);
+export function pointsFor(distance, hintsUsed, mode = 'russia') {
+  return Math.round(MAX_POINTS * Math.exp(-distance / (mode === 'academy' ? 1 : 500)) * 0.8 ** hintsUsed);
 }

@@ -1,3 +1,4 @@
+import { initTournament, openTournament, leaveTournamentScreen } from './tournament.js';
 import { DIFFICULTIES, Game, ROUND_COUNT, eligibleLocations } from './game.js';
 import { GuessMap } from './map.js';
 import { bestRecord, records, saveRecord, unlockLocation, unlockedLocations } from './storage.js';
@@ -9,10 +10,11 @@ const MODES = {
   nature: { label: 'Природа', icon: 'nature', photo: '031', caption: 'Горы, озёра и заповедники' },
   siberia: { label: 'Сибирь', icon: 'nature', caption: 'От Оби до Байкала' },
   archive: { label: 'Исторические фотографии', icon: 'camera', caption: 'Снимки начала XX века' },
+  academy: { label: 'Академгородок НСК', icon: 'city', caption: 'Кампус и знакомые места' },
   peoples: { label: 'Народы России', icon: 'users', caption: 'Памятники и культурные традиции' },
 };
 const mainModes = ['cities', 'culture', 'nature', 'mixed'];
-const extraModes = ['siberia', 'archive', 'peoples'];
+const extraModes = ['siberia', 'archive', 'peoples', 'academy'];
 const selector = (id) => document.getElementById(id);
 const number = new Intl.NumberFormat('ru-RU');
 const distanceFormat = new Intl.NumberFormat('ru-RU', { maximumFractionDigits: 1 });
@@ -32,7 +34,7 @@ const node = (tag, text, className) => {
   return element;
 };
 const put = (id, value) => { selector(id).textContent = value; };
-const distanceText = (km) => km === null ? '—' : `${distanceFormat.format(km)} км`;
+const distanceText = (km) => km === null ? '—' : km < 1 ? `${count(Math.round(km * 1000))} м` : `${distanceFormat.format(km)} км`;
 const photoCredit = (place) => `${place.imageAuthor} · ${place.imageLicense}`;
 const modeLink = (mode) => `#settings/${mode}`;
 
@@ -136,13 +138,14 @@ function selectScreen(name) {
 function route() {
   const [page, mode] = location.hash.slice(1).split('/');
   const old = screen;
-  let next = ['home', 'settings', 'game', 'summary', 'atlas', 'records', 'about'].includes(page) ? page : 'home';
+  let next = ['home', 'settings', 'game', 'summary', 'atlas', 'records', 'about', 'tournament'].includes(page) ? page : 'home';
   if ((next === 'game' && !game) || (next === 'summary' && !lastSummary)) next = 'settings';
   if (old === 'game' && next !== 'game') {
     stopTimer();
     if (game?.phase !== 'finished') game = null;
   }
   if (next === 'settings' && Object.hasOwn(MODES, mode)) selectedMode = mode;
+  if (old === 'tournament' && next !== 'tournament') leaveTournamentScreen();
   selectScreen(next);
   switch (next) {
     case 'settings': syncSettings(); break;
@@ -150,6 +153,7 @@ function route() {
     case 'summary': renderSummary(); break;
     case 'atlas': renderAtlas(); break;
     case 'records': renderRecords(); break;
+    case 'tournament': openTournament(mode); break;
   }
   if (page === 'rules') {
     selector('rules').scrollIntoView();
@@ -194,9 +198,9 @@ function renderRound() {
       updateMapHelp('Метка установлена. Её можно перенести.');
       return true;
     }, (message) => updateMapHelp(message));
-  } else {
-    gameMap.reset();
   }
+  gameMap.setRegion(game.mode === 'academy' ? 'academy' : game.mode === 'siberia' ? 'siberia' : 'russia');
+  gameMap.reset();
   updateMapHelp(gameMap.tileWarning ? 'Поставьте метку. Часть карты показана в резервном режиме.' : 'Поставьте метку на карте.');
   selector('hints').replaceChildren();
   updateHint();
@@ -392,6 +396,11 @@ selector('hint').addEventListener('click', () => {
   refreshTimer();
 });
 selector('reset-map').addEventListener('click', () => gameMap?.recenter());
+selector('expand-map').addEventListener('click', () => {
+  const expanded = selector('game').querySelector('.play-grid').classList.toggle('map-expanded');
+  selector('expand-map').setAttribute('aria-pressed', String(expanded));
+  gameMap?.resize();
+});
 selector('submit-guess').addEventListener('click', completeRound);
 selector('next-round').addEventListener('click', nextRound);
 const photoDialog = selector('photo-dialog');
@@ -411,6 +420,7 @@ window.addEventListener('storage', () => {
   if (screen === 'atlas') renderAtlas();
 });
 
+initTournament();
 createHomeModes();
 createSettings();
 updateHeader();
