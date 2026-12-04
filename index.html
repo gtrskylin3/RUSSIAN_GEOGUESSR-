@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101829">
+  <meta name="description" content="ГеоРоссия — географическая игра. Угадывайте места по фотографиям и открывайте историю России.">
+  <title>ГеоРоссия — угадайте место по фото</title>
+  <link rel="icon" href="assets/compass.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/game.css">
+  <script defer src="assets/vendor/leaflet/leaflet.js"></script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">К содержанию</a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15.7 8.3-2.1 5.3-5.3 2.1 2.1-5.3 5.3-2.1Z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6Zm6-3v15m6-12v15"/></symbol>
+    <symbol id="i-city" viewBox="0 0 24 24"><path d="M3 21h18M5 21V8h5v13m0 0V3h5v18m0 0V10h4v11M7.5 11h0m0 3h0m5-7h0m0 3h0m0 3h0m5 1h0"/></symbol>
+    <symbol id="i-culture" viewBox="0 0 24 24"><path d="M3 8h18L12 3 3 8Zm1 13h16M6 17V9m4 8V9m4 8V9m4 8V9M4 18h16"/></symbol>
+    <symbol id="i-nature" viewBox="0 0 24 24"><path d="m2 20 7-14 3 6 3-4 7 12H2Zm4.7-9.4 2.3 2.1 1.8-1.6"/></symbol>
+    <symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M3 6h3c4 0 6 12 10 12h5m-4-4 4 4-4 4M3 18h3c1.2 0 2.3-1.1 3.2-2.7M14 7.5c.6-.9 1.3-1.5 2-1.5h5m-4-4 4 4-4 4"/></symbol>
+    <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 3h8v6a4 4 0 0 1-8 0V3Zm0 2H4v2a4 4 0 0 0 4 4m8-6h4v2a4 4 0 0 1-4 4m-4 2v5m-4 3h8m-7 0 1-3h4l1 3"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m8 5 12 7-12 7V5Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 7h4l2-3h4l2 3h4a1 1 0 0 1 1 1v11H3V8a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13" r="3"/></symbol>
+    <symbol id="i-timer" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6m4 4 1-1"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6C9 4 6 4 3 5v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1Zm0 0v14"/></symbol>
+    <symbol id="i-hint" viewBox="0 0 24 24"><path d="M9 18h6m-5 3h4M8 13a6 6 0 1 1 8 0c-.6.7-1 1.5-1 2H9c0-.5-.4-1.3-1-2Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20v-2a5 5 0 0 1 5-5h2a5 5 0 0 1 5 5v2m1-15a3 3 0 1 1 0 6m2 2a5 5 0 0 1 3 5v2"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#home" aria-label="ГеоРоссия, главная"><span class="brand-icon"><svg><use href="#i-compass"/></svg></span><span>Гео<span>Россия</span></span></a>
+      <nav class="site-nav" id="site-nav" aria-label="Основное меню">
+        <a href="#home" data-nav="home">Главная</a>
+        <a href="#settings" data-nav="game">Играть</a>
+        <a href="#atlas" data-nav="atlas">Энциклопедия</a>
+        <a href="#about" data-nav="about">О проекте</a>
+      </nav>
+      <a class="record" href="#records"><svg><use href="#i-trophy"/></svg><span>Рекорд <strong id="header-record">0</strong></span></a>
+      <button class="icon-button mobile-menu" type="button" aria-label="Меню" aria-expanded="false" aria-controls="site-nav"><svg><use href="#i-menu"/></svg></button>
+    </div>
+  </header>
+
+  <main id="content" class="shell">
+    <section id="home" data-screen>
+      <div class="hero">
+        <div class="hero-content">
+          <div class="eyebrow"><svg><use href="#i-compass"/></svg> Географическая игра</div>
+          <h1>Угадай место.<br><em>Открой Россию.</em></h1>
+          <p>Узнавайте Россию по реальным фотографиям. Отмечайте места на карте, набирайте очки и открывайте их историю.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#settings"><svg><use href="#i-play"/></svg> Начать игру</a>
+            <a class="button secondary" href="#rules"><svg><use href="#i-info"/></svg> Как играть</a>
+          </div>
+        </div>
+        <div class="hero-caption"><svg><use href="#i-pin"/></svg><span id="hero-caption">Шавлинское озеро, Алтай</span></div>
+      </div>
+      <div class="home-stats" aria-label="Об игре">
+        <div><span class="stat-icon"><svg><use href="#i-map"/></svg></span><span><strong>5</strong><small>раундов за игру</small></span></div>
+        <div><span class="stat-icon"><svg><use href="#i-pin"/></svg></span><span><strong id="location-count">50</strong><small>реальных мест</small></span></div>
+        <div><span class="stat-icon"><svg><use href="#i-trophy"/></svg></span><span><strong>25 000</strong><small>очков максимум</small></span></div>
+      </div>
+      <section class="home-section" aria-labelledby="categories-title">
+        <div class="section-head"><div><h2 id="categories-title">Выберите категорию</h2><p>Что хотите исследовать сегодня?</p></div></div>
+        <div class="category-grid" id="home-categories"></div>
+        <div class="extra-categories" id="home-extras"></div>
+      </section>
+      <section class="home-section rules" id="rules" aria-labelledby="rules-title">
+        <div class="section-head"><div><h2 id="rules-title">Как играть</h2><p>За пять раундов можно набрать до 25 000 очков.</p></div></div>
+        <div class="rules-grid">
+          <div><span class="stat-icon"><svg><use href="#i-camera"/></svg></span><h3>Изучите фотографию</h3><p>Обращайте внимание на рельеф, здания и детали снимка.</p></div>
+          <div><span class="stat-icon"><svg><use href="#i-map"/></svg></span><h3>Поставьте метку</h3><p>Выберите точку на карте. До подтверждения метку можно перемещать.</p></div>
+          <div><span class="stat-icon"><svg><use href="#i-trophy"/></svg></span><h3>Сравните ответ</h3><p>Чем ближе метка к правильной точке, тем больше очков. Каждая подсказка уменьшает результат на 20%.</p></div>
+        </div>
+      </section>
+    </section>
+
+    <section id="settings" class="inner-screen" data-screen hidden aria-labelledby="settings-title">
+      <div class="section-head"><div><div class="eyebrow">Новая игра</div><h1 id="settings-title">Настройка игры</h1><p>Выберите категорию и сложность для пяти раундов.</p></div></div>
+      <form id="settings-form" class="settings-form">
+        <fieldset><legend>Категория</legend><div class="option-grid" id="categories"></div></fieldset>
+        <fieldset><legend>Сложность</legend><div class="option-grid difficulty-grid" id="difficulties"></div></fieldset>
+        <div class="settings-bottom">
+          <div><p id="pool-message" role="status"></p><button id="fallback-mode" type="button" class="button secondary compact" hidden>Выбрать смешанный режим</button></div>
+          <button class="button primary" id="start-game" type="submit" disabled><svg><use href="#i-play"/></svg> Начать игру</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="game" class="inner-screen game-screen" data-screen hidden aria-labelledby="round-title">
+      <div class="game-top">
+        <div><div class="eyebrow" id="game-mode"></div><h1 id="round-title" tabindex="-1">Раунд 1 / 5</h1><div id="round-progress" class="round-progress" aria-hidden="true"></div></div>
+        <div class="game-metrics">
+          <div class="metric" id="timer-box"><svg><use href="#i-timer"/></svg><span><small>Время</small><strong id="timer" role="timer">—</strong></span></div>
+          <div class="metric"><svg><use href="#i-trophy"/></svg><span><small>Очки</small><strong id="game-score">0</strong></span></div>
+        </div>
+      </div>
+      <div class="play-grid">
+        <div class="panel photo-panel">
+          <div class="panel-head"><svg><use href="#i-camera"/></svg><h2>Фотография</h2><button class="icon-button" id="expand-photo" type="button" aria-label="Увеличить фотографию"><svg><use href="#i-expand"/></svg></button></div>
+          <div class="photo-frame"><img id="round-photo" alt="Фотография загадочной локации"><p id="photo-status" role="status" hidden></p></div>
+          <div class="photo-bottom">
+            <button type="button" class="button secondary compact" id="hint"><svg><use href="#i-hint"/></svg> <span id="hint-label">Подсказка</span></button>
+            <ul id="hints" aria-live="polite"></ul>
+          </div>
+        </div>
+        <div class="panel map-panel">
+          <div class="panel-head"><svg><use href="#i-map"/></svg><h2>Карта</h2><button type="button" class="icon-button" id="reset-map" aria-label="Показать всю карту"><svg><use href="#i-compass"/></svg></button></div>
+          <div class="map-frame"><div id="map" role="region" aria-label="Игровая карта. Клавиши со стрелками перемещают карту, Enter ставит метку в центре."></div><span class="map-crosshair" aria-hidden="true"></span></div>
+          <div class="map-bottom"><p id="map-help" aria-live="polite">Поставьте метку на карте.</p><button class="button primary compact" type="button" id="submit-guess" disabled><svg><use href="#i-check"/></svg> Подтвердить</button></div>
+        </div>
+      </div>
+      <article class="panel round-result" id="round-result" hidden tabindex="-1">
+        <div><p class="eyebrow" id="result-category"></p><h2 id="result-title"></h2><p class="place-region" id="result-region"></p><p id="result-description"></p><div class="source-row"><a id="result-source" target="_blank" rel="noopener">Источник справки</a><a id="result-photo-source" target="_blank" rel="noopener">Права на фото</a></div></div>
+        <div class="result-action"><div class="result-stats"><div><span>Расстояние</span><strong id="result-distance"></strong></div><div><span>Очки за раунд</span><strong id="result-points"></strong></div></div><p id="result-status"></p><button id="next-round" class="button primary" type="button">Следующий раунд</button></div>
+      </article>
+    </section>
+
+    <section id="summary" class="inner-screen" data-screen hidden aria-labelledby="summary-title">
+      <div class="section-head"><div><div class="eyebrow" id="summary-mode"></div><h1 id="summary-title">Итоги игры</h1><p id="summary-message"></p></div></div>
+      <div class="stats-grid" id="summary-stats"></div>
+      <div class="panel table-panel"><table><caption>Результаты раундов</caption><thead><tr><th>Раунд</th><th>Место</th><th>Расстояние</th><th>Очки</th></tr></thead><tbody id="summary-rounds"></tbody></table></div>
+      <div class="button-row"><a href="#settings" class="button primary"><svg><use href="#i-play"/></svg> Новая игра</a><a href="#atlas" class="button secondary"><svg><use href="#i-book"/></svg> Открытые места</a></div>
+    </section>
+
+    <section id="atlas" class="inner-screen" data-screen hidden aria-labelledby="atlas-title">
+      <div class="section-head"><div><div class="eyebrow">Ваши открытия</div><h1 id="atlas-title">Энциклопедия</h1><p id="atlas-count"></p></div><a href="#settings" class="button primary"><svg><use href="#i-play"/></svg> Играть</a></div>
+      <div id="atlas-list" class="atlas-grid"></div>
+    </section>
+
+    <section id="records" class="inner-screen" data-screen hidden aria-labelledby="records-title">
+      <div class="section-head"><div><div class="eyebrow">Ваши результаты</div><h1 id="records-title">Рекорды</h1><p>Лучшие результаты по категориям и сложности в этом браузере.</p></div><a href="#settings" class="button primary"><svg><use href="#i-play"/></svg> Играть</a></div>
+      <div class="panel table-panel" id="records-content"></div>
+    </section>
+
+    <section id="about" class="inner-screen" data-screen hidden aria-labelledby="about-title">
+      <div class="section-head"><div><div class="eyebrow">Образовательный проект</div><h1 id="about-title">О проекте</h1><p>Изучение исторического, культурного и географического многообразия России посредством интерактивной образовательной игры.</p></div></div>
+      <div class="about-grid">
+        <article class="panel text-panel"><h2>Цель</h2><p>Помочь игрокам связывать географическое положение места с его природой, историей и культурой. После каждого ответа можно прочитать справку, проверить источник и вернуться к открытому месту в энциклопедии.</p></article>
+        <article class="panel text-panel"><h2>Команда</h2><p>Учебная команда проекта «ГеоРоссия».</p><ul><li>Интерфейс и адаптивная вёрстка</li><li>Картография и игровая логика</li><li>Каталог, хранение прогресса и проверка</li></ul></article>
+        <article class="panel text-panel"><h2>Карта и фотографии</h2><p>Карта работает на Leaflet. Картографические данные предоставляют участники OpenStreetMap. Резервный контур основан на Natural Earth.</p><div class="source-row"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">Лицензия OpenStreetMap</a><a href="sources.html" target="_blank" rel="noopener">Источники проекта</a></div></article>
+        <article class="panel text-panel"><h2>Справки и лицензии</h2><p>У каждого места есть ссылка на источник справки, оригинальную фотографию и её лицензию. Эти сведения появляются после ответа и сохраняются в энциклопедии.</p><div class="source-row"><a href="sources.html" target="_blank" rel="noopener">Полный каталог источников</a></div></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="shell footer-inner">
+    <a class="brand footer-brand" href="#home"><span class="brand-icon"><svg><use href="#i-compass"/></svg></span><span>Гео<span>Россия</span></span></a>
+    <span>Образовательная игра о России</span>
+    <div><a href="#about">О проекте</a><a href="sources.html">Источники</a></div>
+  </div></footer>
+  <dialog id="photo-dialog"><button class="icon-button" aria-label="Закрыть фотографию"><svg><use href="#i-x"/></svg></button><img alt="Увеличенная фотография текущего раунда"></dialog>
+  <noscript><div class="shell noscript">Для игры нужно включить JavaScript.</div></noscript>
+</body>
+</html>

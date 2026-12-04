@@ -1,0 +1,1144 @@
+[
+  {
+    "id": 1,
+    "name": "Собор Василия Блаженного",
+    "city": "Москва",
+    "region": "Москва",
+    "category": "cities",
+    "difficulty": "easy",
+    "description": "Покровский собор построили в XVI веке по повелению Ивана IV в память о взятии Казани. Несколько церквей собора объединены галереями.",
+    "latitude": 55.75252,
+    "longitude": 37.62312,
+    "tags": [],
+    "hints": [
+      "Объект стоит на Красной площади.",
+      "Это столица России."
+    ],
+    "sourceUrl": "https://whc.unesco.org/en/list/545/",
+    "image": "assets/images/001.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Saint_Basil%27s_Cathedral_in_Moscow.jpg",
+    "imageAuthor": "Tsy1980",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": 2,
+    "name": "Дворцовая площадь",
+    "city": "Санкт-Петербург",
+    "region": "Санкт-Петербург",
+    "category": "cities",
+    "difficulty": "easy",
+    "description": "Архитектурный ансамбль площади объединяет Зимний дворец и здание Главного штаба. Александровская колонна была установлена в память о победе над Наполеоном.",
+    "latitude": 59.93902,
+    "longitude": 30.3158,
+    "tags": [],
+    "hints": [
+      "Площадь находится недалеко от Невы.",
+      "Окна Зимнего дворца выходят на эту площадь."
+    ],
+    "sourceUrl": "https://www.culture.ru/institutes/13685/dvorcovaya-ploshad",
+    "image": "assets/images/002.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Palace_Square_2010_0603.jpg",
+    "imageAuthor": "Peterburg23",
+    "imageLicense": "Public domain",
+    "imageLicenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "id": 3,
+    "name": "Казанский кремль",
+    "city": "Казань",
+    "region": "Республика Татарстан",
+    "category": "cities",
+    "difficulty": "easy",
+    "description": "Казанский кремль объединяет памятники разных эпох. В 2000 году ЮНЕСКО включила ансамбль в Список всемирного наследия.",
+    "latitude": 55.79884,
+    "longitude": 49.10548,
+    "tags": [],
+    "hints": [
+      "Город стоит у Волги и Казанки.",
+      "В ансамбль входят Благовещенский собор и мечеть Кул-Шариф."
+    ],
+    "sourceUrl": "https://whc.unesco.org/en/list/980/",
+    "image": "assets/images/003.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%80%D0%B5%D0%BC%D0%BB%D1%8C._%D0%9F%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0_%D1%81_%D0%BA%D0%BE%D0%BB%D0%B5%D1%81%D0%B0_%D0%BE%D0%B1%D0%BE%D0%B7%D1%80%D0%B5%D0%BD%D0%B8%D1%8F.jpg",
+    "imageAuthor": "Fendes",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": 4,
+    "name": "Вид с Мамаева кургана",
+    "city": "Волгоград",
+    "region": "Волгоградская область",
+    "category": "cities",
+    "difficulty": "easy",
+    "description": "Мамаев курган был важной высотой во время Сталинградской битвы. В 1967 году здесь открыли мемориальный комплекс. На снимке видна Волга со стороны кургана.",
+    "latitude": 48.74223,
+    "longitude": 44.53715,
+    "tags": [],
+    "hints": [
+      "Ищи город на Нижней Волге.",
+      "Город прежде назывался Сталинградом."
+    ],
+    "sourceUrl": "https://stalingrad-battle.ru/",
+    "image": "assets/images/004.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:May2015_Volgograd_img05_View_from_Mamaev_Hill.jpg",
+    "imageAuthor": "A.Savin",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "id": 5,
+    "name": "Новосибирский театр оперы и балета",
+    "city": "Новосибирск",
+    "region": "Новосибирская область",
+    "category": "cities",
+    "difficulty": "easy",
+    "description": "Театр открылся в мае 1945 года оперой «Иван Сусанин». Здание с большим куполом стало одной из главных достопримечательностей города.",
+    "latitude": 55.0301,
+    "longitude": 82.92386,
+    "tags": [
+      "siberia"
+    ],
+    "hints": [
+      "Город стоит на Оби.",
+      "Театр находится на площади Ленина крупнейшего города Сибири."
+    ],
+    "sourceUrl": "https://novat.ru/",
+    "image": "assets/images/005.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BB%D0%BE%D0%BD%D0%B0%D0%B4%D0%B0._%D0%93%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B0%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%82%D0%B5%D0%B0%D1%82%D1%80_%D0%BE%D0%BF%D0%B5%D1%80%D1%8B_%D0%B8_%D0%B1%D0%B0%D0%BB%D0%B5%D1%82%D0%B0._%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D0%B8%D0%B1%D0%B8%D1%80%D1%81%D0%BA._%D0%9D%D0%BE%D1%8F%D0%B1%D1%80%D1%8C_2015_-_panoramio.jpg",
+    "imageAuthor": "Vadim Indeikin",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "id": 6,
+    "name": "Русский мост",
+    "city": "Владивосток",
+    "region": "Приморский край",
+    "category": "cities",
+    "difficulty": "medium",
+    "description": "Вантовый мост соединяет полуостров Назимова и остров Русский через пролив Босфор Восточный. Движение по мосту открыли в 2012 году.",
+    "latitude": 43.06373,
+    "longitude": 131.90898,
+    "tags": [],
+    "hints": [
+      "Мост расположен у Японского моря.",
+      "Город — конечная точка Транссиба."
+    ],
+    "sourceUrl": "https://www.tsagi.ru/pressroom/news/4456/",
+    "image": "assets/images/006.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Russky_Bridge_(October_2024)-0_2.jpg",
+    "imageAuthor": "Vyacheslav Bukharov",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": 7,
+    "name": "Спасская церковь",
+    "city": "Иркутск",
+    "region": "Иркутская область",
+    "category": "cities",
+    "difficulty": "medium",
+    "description": "Спасская церковь входит в число старейших каменных зданий Иркутска. Её возвели в начале XVIII века на территории бывшего острога.",
+    "latitude": 52.28905,
+    "longitude": 104.28054,
+    "tags": [
+      "siberia"
+    ],
+    "hints": [
+      "Город стоит на Ангаре.",
+      "Он расположен недалеко от западного берега Байкала."
+    ],
+    "sourceUrl": "https://cbs-irkutsk.ru/1709/",
+    "image": "assets/images/007.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:RU_Irkutsk_Church_of_the_Holy_Mandylion.jpg",
+    "imageAuthor": "Alexander Klink",
+    "imageLicense": "CC BY 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+    "id": 8,
+    "name": "Храм на Крови",
+    "city": "Екатеринбург",
+    "region": "Свердловская область",
+    "category": "cities",
+    "difficulty": "medium",
+    "description": "Храм построен на месте дома Ипатьева, где в 1918 году расстреляли Николая II и его семью. Строительство завершили в 2003 году.",
+    "latitude": 56.84434,
+    "longitude": 60.6081,
+    "tags": [],
+    "hints": [
+      "Город расположен на Среднем Урале.",
+      "Ищи город на реке Исети."
+    ],
+    "sourceUrl": "https://ekaterinburg-eparhia.ru/",
+    "image": "assets/images/008.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Church_on_Blood.jpg",
+    "imageAuthor": "Nucl0id",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "id": 9,
+    "name": "Кафедральный собор на острове Канта",
+    "city": "Калининград",
+    "region": "Калининградская область",
+    "category": "cities",
+    "difficulty": "medium",
+    "description": "Кирпичный готический собор на острове Кнайпхоф начали строить в XIV веке. Рядом с его стеной находится могила философа Иммануила Канта.",
+    "latitude": 54.70606,
+    "longitude": 20.5115,
+    "tags": [],
+    "hints": [
+      "Ищи российский регион на Балтике.",
+      "Город до 1946 года назывался Кёнигсбергом."
+    ],
+    "sourceUrl": "https://sobor-kaliningrad.ru/",
+    "image": "assets/images/009.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Kaliningrad_05-2017_img04_Kant_Island.jpg",
+    "imageAuthor": "A.Savin",
+    "imageLicense": "FAL",
+    "imageLicenseUrl": "http://artlibre.org/licence/lal/en"
+  },
+  {
+    "id": 10,
+    "name": "Нижегородский кремль",
+    "city": "Нижний Новгород",
+    "region": "Нижегородская область",
+    "category": "cities",
+    "difficulty": "medium",
+    "description": "Каменный кремль построили в начале XVI века. Его башни и стены спускаются по склону к Волге.",
+    "latitude": 56.32848,
+    "longitude": 44.00207,
+    "tags": [],
+    "hints": [
+      "Город стоит в месте слияния двух крупных рек.",
+      "Здесь Ока впадает в Волгу."
+    ],
+    "sourceUrl": "https://kremlnn.ru/history/",
+    "image": "assets/images/010.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B8%D0%B4_%D0%BD%D0%B0_%D0%9D%D0%B8%D0%B6%D0%B5%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%80%D0%B5%D0%BC%D0%BB%D1%8C_%D1%81_%D0%B2%D1%8B%D1%81%D0%BE%D1%82%D1%8B_cropped.jpg",
+    "imageAuthor": "WildPea",
+    "imageLicense": "CC0",
+    "imageLicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+    "id": 11,
+    "name": "Старый железнодорожный мост через Енисей",
+    "city": "Красноярск",
+    "region": "Красноярский край",
+    "category": "cities",
+    "difficulty": "hard",
+    "description": "Железнодорожный мост через Енисей открыли в 1899 году. Он связал участки Транссибирской магистрали. Старый мост позднее разобрали, а снимок сохранил его облик.",
+    "latitude": 55.9934,
+    "longitude": 92.8422,
+    "tags": [
+      "siberia"
+    ],
+    "hints": [
+      "Объект был частью Транссиба.",
+      "Ищи переправу через Енисей в крупном сибирском городе."
+    ],
+    "sourceUrl": "https://www.kkkm.ru/static/uploaded/files/Catalog/CD_Krasnoyarsk_city/XIX_b/Krasnoyarsk_XIX_b_13/Krasnoyarsk_XIX_b_13.html",
+    "image": "assets/images/011.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Bridge_over_Yenisei.jpg",
+    "imageAuthor": "Автор не установлен",
+    "imageLicense": "Public domain",
+    "imageLicenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "id": 12,
+    "name": "Воскресенская церковь",
+    "city": "Томск",
+    "region": "Томская область",
+    "category": "cities",
+    "difficulty": "hard",
+    "description": "Каменная Воскресенская церковь на Воскресенской горе была построена на рубеже XVIII и XIX веков. Её облик связан с традициями сибирского барокко.",
+    "latitude": 56.49132,
+    "longitude": 84.95587,
+    "tags": [
+      "siberia"
+    ],
+    "hints": [
+      "Город расположен на реке Томь.",
+      "Он старше соседнего Новосибирска почти на три столетия."
+    ],
+    "sourceUrl": "https://www.culture.ru/institutes/10089/cerkov-voskreseniya-khristova-v-tomske",
+    "image": "assets/images/012.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BE%D1%81%D0%BA%D1%80%D0%B5%D1%81%D0%B5%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D1%86%D0%B5%D1%80%D0%BA%D0%BE%D0%B2%D1%8C_(%D0%A2%D0%BE%D0%BC%D1%81%D0%BA).jpg",
+    "imageAuthor": "Павел Андрющенко",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "id": 13,
+    "name": "Астраханский кремль",
+    "city": "Астрахань",
+    "region": "Астраханская область",
+    "category": "cities",
+    "difficulty": "hard",
+    "description": "Каменные укрепления кремля заложили в конце XVI века. Успенский собор и колокольня формируют силуэт ансамбля над волжской дельтой.",
+    "latitude": 46.34815,
+    "longitude": 48.032,
+    "tags": [],
+    "hints": [
+      "Город расположен близ Каспийского моря.",
+      "Ищи в дельте Волги."
+    ],
+    "sourceUrl": "https://astmuseum.ru/",
+    "image": "assets/images/013.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:%D0%90%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%80%D0%B5%D0%BC%D0%BB%D1%8C.jpg",
+    "imageAuthor": "Astrakhan-musei",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": 14,
+    "name": "Старая Сарепта",
+    "city": "Волгоград",
+    "region": "Волгоградская область",
+    "category": "cities",
+    "difficulty": "hard",
+    "description": "Поселение Сарепта основали в XVIII веке выходцы из гернгутской общины. В исторических зданиях теперь работает музей-заповедник.",
+    "latitude": 48.51312,
+    "longitude": 44.54575,
+    "tags": [],
+    "hints": [
+      "Поселение возникло на Нижней Волге.",
+      "Сейчас музей находится на юге Волгограда."
+    ],
+    "sourceUrl": "https://sareptamuseum.ru/",
+    "image": "assets/images/014.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Altes_Sarepta-Foto_4k.jpg",
+    "imageAuthor": "Vf111",
+    "imageLicense": "CC0",
+    "imageLicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+    "id": 15,
+    "name": "Спасо-Преображенский собор",
+    "city": "Пермь",
+    "region": "Пермский край",
+    "category": "cities",
+    "difficulty": "hard",
+    "description": "В бывшем Спасо-Преображенском соборе с 1932 года размещалась Пермская художественная галерея. Среди её коллекций особенно известна пермская деревянная скульптура.",
+    "latitude": 58.01762,
+    "longitude": 56.23319,
+    "tags": [],
+    "hints": [
+      "Город стоит на Каме.",
+      "Название города дало имя геологическому периоду."
+    ],
+    "sourceUrl": "https://permartmuseum.ru/",
+    "image": "assets/images/015.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Perm_museum.jpg",
+    "imageAuthor": "shakko",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "id": 16,
+    "name": "Кижский погост",
+    "city": "Кижи",
+    "region": "Республика Карелия",
+    "category": "culture",
+    "difficulty": "easy",
+    "description": "Ансамбль на острове Кижи включает две деревянные церкви и колокольню. Преображенская церковь начала XVIII века знаменита двадцатью двумя главами.",
+    "latitude": 62.06667,
+    "longitude": 35.225,
+    "tags": [],
+    "hints": [
+      "Ансамбль находится на острове.",
+      "Остров расположен в Онежском озере."
+    ],
+    "sourceUrl": "https://whc.unesco.org/en/list/544/",
+    "image": "assets/images/016.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Kizhi_06-2017_img08_Pogost_view.jpg",
+    "imageAuthor": "A.Savin",
+    "imageLicense": "FAL",
+    "imageLicenseUrl": "http://artlibre.org/licence/lal/en"
+  },
+  {
+    "id": 17,
+    "name": "Большой каскад Петергофа",
+    "city": "Петергоф",
+    "region": "Санкт-Петербург",
+    "category": "culture",
+    "difficulty": "easy",
+    "description": "Большой каскад — часть дворцово-паркового ансамбля, основанного Петром I у Финского залива. Центральную группу каскада занимает фонтан «Самсон».",
+    "latitude": 59.88529,
+    "longitude": 29.90855,
+    "tags": [],
+    "hints": [
+      "Ищи на берегу Финского залива.",
+      "Резиденция находится к западу от Санкт-Петербурга."
+    ],
+    "sourceUrl": "https://peterhofmuseum.ru/",
+    "image": "assets/images/017.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Grand_Cascade_of_Peterhof_01.jpg",
+    "imageAuthor": "Florstein ( Telegram: WikiPhoto.Space )",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": 18,
+    "name": "Троице-Сергиева лавра",
+    "city": "Сергиев Посад",
+    "region": "Московская область",
+    "category": "culture",
+    "difficulty": "easy",
+    "description": "Монастырь возник вокруг обители Сергия Радонежского в XIV веке. Его ансамбль входит в Список всемирного наследия ЮНЕСКО.",
+    "latitude": 56.31033,
+    "longitude": 38.1297,
+    "tags": [],
+    "hints": [
+      "Это один из городов Золотого кольца.",
+      "Город носит имя Сергия Радонежского."
+    ],
+    "sourceUrl": "https://whc.unesco.org/en/list/657/",
+    "image": "assets/images/018.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B5%D1%80%D0%B3%D0%B8%D0%B5%D0%B2_%D0%9F%D0%BE%D1%81%D0%B0%D0%B4._%D0%A2%D1%80%D0%BE%D0%B8%D1%86%D0%B5-%D0%A1%D0%B5%D1%80%D0%B3%D0%B8%D0%B5%D0%B2%D0%B0_%D0%BB%D0%B0%D0%B2%D1%80%D0%B0._1.jpg",
+    "imageAuthor": "Александр Гришин",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "id": 19,
+    "name": "Церковь Покрова на Нерли",
+    "city": "Боголюбово",
+    "region": "Владимирская область",
+    "category": "culture",
+    "difficulty": "easy",
+    "description": "Белокаменный храм XII века стоит на заливном лугу при впадении Нерли в Клязьму. ЮНЕСКО включает его в группу белокаменных памятников Владимира и Суздаля.",
+    "latitude": 56.19624,
+    "longitude": 40.56131,
+    "tags": [],
+    "hints": [
+      "Храм стоит на лугу у двух рек.",
+      "Ищи у Боголюбова, рядом с Владимиром."
+    ],
+    "sourceUrl": "https://whc.unesco.org/en/list/633/",
+    "image": "assets/images/019.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Bogolyubovo_asv2019-01_img06_Intercession_Church.jpg",
+    "imageAuthor": "A.Savin",
+    "imageLicense": "FAL",
+    "imageLicenseUrl": "http://artlibre.org/licence/lal/en"
+  },
+  {
+    "id": 20,
+    "name": "Суздальский кремль",
+    "city": "Суздаль",
+    "region": "Владимирская область",
+    "category": "culture",
+    "difficulty": "easy",
+    "description": "Кремль — древнейшая часть Суздаля. В его ансамбль входит белокаменный Рождественский собор с позднейшими пристройками.",
+    "latitude": 56.41783,
+    "longitude": 40.44149,
+    "tags": [],
+    "hints": [
+      "Место входит в Золотое кольцо.",
+      "Ищи город на реке Каменке."
+    ],
+    "sourceUrl": "https://whc.unesco.org/en/list/633/",
+    "image": "assets/images/020.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Suzdal_asv2019-01_img40_Kremlin_view.jpg",
+    "imageAuthor": "A.Savin",
+    "imageLicense": "FAL",
+    "imageLicenseUrl": "http://artlibre.org/licence/lal/en"
+  },
+  {
+    "id": 21,
+    "name": "Соловецкий монастырь",
+    "city": "Соловецкий",
+    "region": "Архангельская область",
+    "category": "culture",
+    "difficulty": "medium",
+    "description": "Монастырский ансамбль сформировался на островах Белого моря. Его каменные стены и башни сложены из крупных валунов.",
+    "latitude": 65.02412,
+    "longitude": 35.71075,
+    "tags": [],
+    "hints": [
+      "Архипелаг расположен в Белом море.",
+      "Главный остров называется Большой Соловецкий."
+    ],
+    "sourceUrl": "https://whc.unesco.org/en/list/632/",
+    "image": "assets/images/021.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BE%D0%BB%D0%BE%D0%B2%D0%B5%D1%86%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D1%8B%D1%80%D1%8C.jpg",
+    "imageAuthor": "Алексей Задонский",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": 22,
+    "name": "Ферапонтов монастырь",
+    "city": "Ферапонтово",
+    "region": "Вологодская область",
+    "category": "culture",
+    "difficulty": "medium",
+    "description": "В соборе Рождества Богородицы сохранился ансамбль росписей Дионисия и его мастерской 1502 года. Комплекс внесён в Список всемирного наследия.",
+    "latitude": 59.95525,
+    "longitude": 38.56763,
+    "tags": [],
+    "hints": [
+      "Место находится в Вологодской области.",
+      "Рядом находятся Кириллов и Белое озеро."
+    ],
+    "sourceUrl": "https://whc.unesco.org/en/list/982/",
+    "image": "assets/images/022.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Ferapontovo_drone_cut.jpg",
+    "imageAuthor": "Trasprd",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": 23,
+    "name": "Болгарское городище",
+    "city": "Болгар",
+    "region": "Республика Татарстан",
+    "category": "culture",
+    "difficulty": "medium",
+    "description": "Городище сохраняет следы Волжской Булгарии и Золотой Орды. Принятие ислама Волжской Булгарией в 922 году стало важным событием в истории региона.",
+    "latitude": 54.98002,
+    "longitude": 49.05204,
+    "tags": [
+      "peoples"
+    ],
+    "hints": [
+      "Это исторический центр Волжской Булгарии.",
+      "Ищи на левом берегу Волги к югу от Казани."
+    ],
+    "sourceUrl": "https://whc.unesco.org/en/list/981/",
+    "image": "assets/images/023.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%BE%D0%B5_%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B8%D1%89%D0%B5_9.JPG",
+    "imageAuthor": "Indeikin",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "id": 24,
+    "name": "Цитадель Нарын-Кала",
+    "city": "Дербент",
+    "region": "Республика Дагестан",
+    "category": "culture",
+    "difficulty": "medium",
+    "description": "Цитадель и городские стены Дербента защищали узкий проход между Кавказом и Каспием. Старый город развивался на пересечении торговых путей.",
+    "latitude": 42.05319,
+    "longitude": 48.27421,
+    "tags": [
+      "peoples"
+    ],
+    "hints": [
+      "Крепость охраняла проход вдоль Каспия.",
+      "Дербент находится на юге Дагестана."
+    ],
+    "sourceUrl": "https://whc.unesco.org/en/list/1070/",
+    "image": "assets/images/024.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D1%8B%D0%B9_%D0%B2%D1%85%D0%BE%D0%B4_%D0%B2_%D1%86%D0%B8%D1%82%D0%B0%D0%B4%D0%B5%D0%BB%D1%8C_%D0%9D%D0%B0%D1%80%D1%8B%D0%BD-%D0%9A%D0%B0%D0%BB%D0%B0.jpg",
+    "imageAuthor": "Сулим Кудусов",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "id": 25,
+    "name": "Иволгинский дацан",
+    "city": "Верхняя Иволга",
+    "region": "Республика Бурятия",
+    "category": "culture",
+    "difficulty": "medium",
+    "description": "Иволгинский дацан, открытый в 1945 году, стал одним из главных центров буддизма в России. Его ансамбль включает храмы, ступы и учебные здания.",
+    "latitude": 51.75889,
+    "longitude": 107.20333,
+    "tags": [
+      "peoples"
+    ],
+    "hints": [
+      "Объект находится в Забайкалье.",
+      "Ищи недалеко от Улан-Удэ."
+    ],
+    "sourceUrl": "https://www.culture.ru/institutes/1642/ivolginskii-dacan",
+    "image": "assets/images/025.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Tsogchen-dugan._The_main_cathedral_church_of_the_Ivolginsky_datsan.jpg",
+    "imageAuthor": "Bgelo777",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": 26,
+    "name": "Башенный комплекс Вовнушки",
+    "city": "Вовнушки",
+    "region": "Республика Ингушетия",
+    "category": "culture",
+    "difficulty": "hard",
+    "description": "Ингушские оборонительные башни стоят на скальных гребнях по сторонам узкого ущелья. Комплекс входит в Джейрахско-Ассинский музей-заповедник.",
+    "latitude": 42.80131,
+    "longitude": 45.01017,
+    "tags": [
+      "peoples"
+    ],
+    "hints": [
+      "Это горный Северный Кавказ.",
+      "Ищи башни в Джейрахском районе Ингушетии."
+    ],
+    "sourceUrl": "https://www.culture.ru/institutes/6483/vovnushki",
+    "image": "assets/images/026.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Vovnushki_(%D0%92%D0%BE%D0%B2%D0%BD%D1%83%D1%88%D0%BA%D0%B8).jpg",
+    "imageAuthor": "Muqale",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": 27,
+    "name": "Берег Томи у Томской писаницы",
+    "city": "Писаная",
+    "region": "Кемеровская область — Кузбасс",
+    "category": "culture",
+    "difficulty": "hard",
+    "description": "Снимок сделан над Томью на территории музея-заповедника. На прибрежных скалах сохранились древние изображения животных, людей и знаков, относящиеся к разным периодам освоения долины.",
+    "latitude": 55.67144,
+    "longitude": 85.63237,
+    "tags": [
+      "siberia",
+      "peoples"
+    ],
+    "hints": [
+      "Рисунки находятся над рекой Томью.",
+      "Ищи к северу от Кемерова."
+    ],
+    "sourceUrl": "https://tomskayapisanitsa.ru/",
+    "image": "assets/images/027.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:The_Tom_river_in_Tomskaya_Pisanitsa.jpg",
+    "imageAuthor": "Saproj",
+    "imageLicense": "Public domain",
+    "imageLicenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "id": 28,
+    "name": "Часовня в Вершинино",
+    "city": "Вершинино",
+    "region": "Архангельская область",
+    "category": "culture",
+    "difficulty": "hard",
+    "description": "Деревня Вершинино лежит на берегу Кенозера. Над ней, на холме, стоит деревянная часовня Николая Чудотворца. Она входит в культурный ландшафт Кенозерья.",
+    "latitude": 62.077842,
+    "longitude": 38.198824,
+    "tags": [],
+    "hints": [
+      "Ищи на Русском Севере.",
+      "Ищи деревню Вершинино на берегу Кенозера."
+    ],
+    "sourceUrl": "https://www.kenozero.ru/o-parke/kulturnoe-nasledie/arkhitektura-kenozerya/kultovaya-arkhitektura/chasovnya-nikolaya-chudotvortsa/",
+    "image": "assets/images/028.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B5%D1%87%D0%B5%D1%80%D0%BD%D0%B5%D0%B5_%D0%92%D0%B5%D1%80%D1%88%D0%B8%D0%BD%D0%B8%D0%BD%D0%BE.jpg",
+    "imageAuthor": "Mpr89",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": 29,
+    "name": "Успенский монастырь Свияжска",
+    "city": "Свияжск",
+    "region": "Республика Татарстан",
+    "category": "culture",
+    "difficulty": "hard",
+    "description": "Монастырь возник в XVI веке. В Успенском соборе сохранились фрески этой эпохи, по которым изучают религиозное искусство и историю региона.",
+    "latitude": 55.77015,
+    "longitude": 48.65927,
+    "tags": [],
+    "hints": [
+      "Ищи у впадения Свияги в Волгу.",
+      "Это остров-град неподалёку от Казани."
+    ],
+    "sourceUrl": "https://whc.unesco.org/en/list/1525/",
+    "image": "assets/images/029.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B2%D0%B8%D1%8F%D0%B6%D1%81%D0%BA_%D0%A3%D1%81%D0%BF%D0%B5%D0%BD%D1%81%D0%BA%D0%BE-%D0%91%D0%BE%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B8%D1%87%D0%BD%D1%8B%D0%B9_%D0%BC%D1%83%D0%B6%D1%81%D0%BA%D0%BE%D0%B9_%D0%BC%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D1%8B%D1%80%D1%8C_%D0%BA%D0%BE%D0%BF%D1%82%D0%B5%D1%80.jpg",
+    "imageAuthor": "Шелковников Евгений Анатольевич",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": 30,
+    "name": "Ростовский кремль",
+    "city": "Ростов Великий",
+    "region": "Ярославская область",
+    "category": "culture",
+    "difficulty": "hard",
+    "description": "Архитектурный ансамбль XVII века создавался как резиденция ростовского митрополита. В него входят Архиерейский двор, соборная площадь и митрополичий сад.",
+    "latitude": 57.18564,
+    "longitude": 39.4143,
+    "tags": [],
+    "hints": [
+      "Кремль стоит у озера Неро.",
+      "Ищи Ростов Великий к юго-западу от Ярославля."
+    ],
+    "sourceUrl": "https://www.rostmuseum.ru/",
+    "image": "assets/images/030.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Rostov_Kremlin_Panorama_S69.JPG",
+    "imageAuthor": "Ludvig14",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": 31,
+    "name": "Скала Шаманка",
+    "city": "Хужир",
+    "region": "Иркутская область",
+    "category": "nature",
+    "difficulty": "easy",
+    "description": "Скала на мысе Бурхан находится на острове Ольхон в Байкале. Очертания двух вершин и близость к Хужиру сделали её узнаваемым видом острова.",
+    "latitude": 53.20485,
+    "longitude": 107.34257,
+    "tags": [
+      "siberia"
+    ],
+    "hints": [
+      "Ищи на берегу самого глубокого озера мира.",
+      "Остров называется Ольхон."
+    ],
+    "sourceUrl": "https://whc.unesco.org/en/list/754/",
+    "image": "assets/images/031.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:RU_Baikal_Burhan_9.jpg",
+    "imageAuthor": "Digr",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": 32,
+    "name": "Гора Белуха",
+    "city": "Усть-Коксинский район",
+    "region": "Республика Алтай",
+    "category": "nature",
+    "difficulty": "easy",
+    "description": "Белуха — высшая вершина Алтая. Гора входит в природный комплекс «Золотые горы Алтая», объект Всемирного наследия ЮНЕСКО.",
+    "latitude": 49.80701,
+    "longitude": 86.59094,
+    "tags": [
+      "siberia"
+    ],
+    "hints": [
+      "Гора находится в верховьях Катуни.",
+      "Вершина расположена у границы с Казахстаном."
+    ],
+    "sourceUrl": "https://whc.unesco.org/en/list/768/",
+    "image": "assets/images/032.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2006-07_altaj_belucha.jpg",
+    "imageAuthor": "Vít Hněvkovský",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+    "id": 33,
+    "name": "Ключевская Сопка",
+    "city": "Ключи",
+    "region": "Камчатский край",
+    "category": "nature",
+    "difficulty": "easy",
+    "description": "Ключевская Сопка — действующий стратовулкан и одна из самых высоких вершин Камчатки. Вулканическая группа включена в объект ЮНЕСКО «Вулканы Камчатки».",
+    "latitude": 56.05764,
+    "longitude": 160.6382,
+    "tags": [],
+    "hints": [
+      "Ищи на тихоокеанском полуострове.",
+      "Ближайший посёлок — Ключи."
+    ],
+    "sourceUrl": "https://whc.unesco.org/en/list/765/",
+    "image": "assets/images/033.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Klju%C4%8Devskaja_za_v%C3%BDchodu_slunce.jpg",
+    "imageAuthor": "Tamten at cs.wikipedia",
+    "imageLicense": "Public domain",
+    "imageLicenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "id": 34,
+    "name": "Эльбрус",
+    "city": "Приэльбрусье",
+    "region": "Кабардино-Балкарская Республика",
+    "category": "nature",
+    "difficulty": "easy",
+    "description": "У Эльбруса две вершины. Западная достигает 5642 метров и является высшей точкой России.",
+    "latitude": 43.34989,
+    "longitude": 42.44528,
+    "tags": [],
+    "hints": [
+      "Это Большой Кавказ.",
+      "Высшая вершина расположена в районе Приэльбрусья."
+    ],
+    "sourceUrl": "https://www.britannica.com/place/Mount-Elbrus",
+    "image": "assets/images/034.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Mount_Elbrus_(cropped).jpg",
+    "imageAuthor": "Aleksandr Markin",
+    "imageLicense": "CC BY-SA 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  {
+    "id": 35,
+    "name": "Куршская коса",
+    "city": "Морское",
+    "region": "Калининградская область",
+    "category": "nature",
+    "difficulty": "easy",
+    "description": "Узкая песчаная коса отделяет Куршский залив от Балтийского моря. Её дюны и поселения образуют общий для России и Литвы объект Всемирного наследия.",
+    "latitude": 55.22596,
+    "longitude": 20.89763,
+    "tags": [],
+    "hints": [
+      "Ищи на Балтийском море.",
+      "Коса тянется от Зеленоградска к Литве."
+    ],
+    "sourceUrl": "https://whc.unesco.org/en/list/994/",
+    "image": "assets/images/035.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Curonian_Spit_NP_05-2017_img16_aerial_view_at_Morskoe.jpg",
+    "imageAuthor": "A.Savin",
+    "imageLicense": "FAL",
+    "imageLicenseUrl": "http://artlibre.org/licence/lal/en"
+  },
+  {
+    "id": 36,
+    "name": "Телецкое озеро",
+    "city": "Артыбаш",
+    "region": "Республика Алтай",
+    "category": "nature",
+    "difficulty": "medium",
+    "description": "Телецкое озеро протянулось между горными хребтами Алтая. Из него вытекает Бия, одна из двух рек, образующих Обь.",
+    "latitude": 51.60377,
+    "longitude": 87.66929,
+    "tags": [
+      "siberia"
+    ],
+    "hints": [
+      "Озеро находится в горной части Алтая.",
+      "На северном берегу расположен Артыбаш."
+    ],
+    "sourceUrl": "https://whc.unesco.org/en/list/768/",
+    "image": "assets/images/036.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B5%D0%BB%D0%B5%D1%86%D0%BA%D0%BE%D0%B5_%D0%BE%D0%B7%D0%B5%D1%80%D0%BE_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0.jpg",
+    "imageAuthor": "Grozovsky",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": 37,
+    "name": "Долина гейзеров",
+    "city": "Кроноцкий заповедник",
+    "region": "Камчатский край",
+    "category": "nature",
+    "difficulty": "medium",
+    "description": "Гейзеры и горячие источники расположены в долине реки Гейзерной. В 1941 году долину исследовали Татьяна Устинова и Анисифор Крупенин.",
+    "latitude": 54.43729,
+    "longitude": 160.13834,
+    "tags": [],
+    "hints": [
+      "Место находится на Камчатке.",
+      "Это территория Кроноцкого заповедника."
+    ],
+    "sourceUrl": "https://kronoki.ru/",
+    "image": "assets/images/037.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BB%D0%B8%D0%BD%D0%B0_%D0%B3%D0%B5%D0%B9%D0%B7%D0%B5%D1%80%D0%BE%D0%B2_(2018).jpg",
+    "imageAuthor": "Malupasic",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": 38,
+    "name": "Красноярские Столбы",
+    "city": "Красноярск",
+    "region": "Красноярский край",
+    "category": "nature",
+    "difficulty": "medium",
+    "description": "Скальные останцы на правобережье Енисея дали название национальному парку. Вокруг них выросла местная традиция скалолазания, известная как столбизм.",
+    "latitude": 55.92704,
+    "longitude": 92.73631,
+    "tags": [
+      "siberia"
+    ],
+    "hints": [
+      "Скалы находятся у крупного города Сибири.",
+      "Ищи на правом берегу Енисея неподалёку от Красноярска."
+    ],
+    "sourceUrl": "https://kras-stolby.ru/",
+    "image": "assets/images/038.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA_%22%D0%A1%D1%82%D0%BE%D0%BB%D0%B1%D1%8B%22,_%D1%81%D1%82%D0%BE%D0%BB%D0%B1_%22%D0%9F%D0%B5%D1%80%D1%8C%D1%8F%22_-_panoramio.jpg",
+    "imageAuthor": "Konstantin Kosmatov",
+    "imageLicense": "CC BY 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  {
+    "id": 39,
+    "name": "Ленские столбы",
+    "city": "Хангаласский улус",
+    "region": "Республика Саха (Якутия)",
+    "category": "nature",
+    "difficulty": "medium",
+    "description": "Цепь скальных башен сформировалась вдоль берега Лены. ЮНЕСКО отмечает в том числе геологическую ценность местных кембрийских пород.",
+    "latitude": 61.11372,
+    "longitude": 127.36169,
+    "tags": [],
+    "hints": [
+      "Скалы вытянулись вдоль одной из крупнейших рек Сибири.",
+      "Ищи к юго-западу от Якутска на берегу Лены."
+    ],
+    "sourceUrl": "https://whc.unesco.org/en/list/1299/",
+    "image": "assets/images/039.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B5%D0%BB%D1%8B%D0%B5_%D0%BD%D0%BE%D1%87%D0%B8_%D0%BD%D0%B0_%D1%82%D0%B5%D1%80%D1%80%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8_%D0%9B%D0%A1.jpg",
+    "imageAuthor": "VasilyevaED",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": 40,
+    "name": "Мраморный каньон Рускеалы",
+    "city": "Рускеала",
+    "region": "Республика Карелия",
+    "category": "nature",
+    "difficulty": "medium",
+    "description": "Каньон возник на месте затопленного мраморного карьера. В XVIII и XIX веках местный мрамор использовали при строительстве и отделке зданий Санкт-Петербурга.",
+    "latitude": 61.94485,
+    "longitude": 30.58023,
+    "tags": [],
+    "hints": [
+      "Ищи в Карелии к северу от Ладоги.",
+      "Ближайший крупный город — Сортавала."
+    ],
+    "sourceUrl": "https://ruskeala.ru/",
+    "image": "assets/images/040.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Ruskeala_Canyon.jpg",
+    "imageAuthor": "Anders98en",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": 41,
+    "name": "Столбы выветривания Маньпупунёр",
+    "city": "Печоро-Илычский заповедник",
+    "region": "Республика Коми",
+    "category": "nature",
+    "difficulty": "hard",
+    "description": "Семь каменных столбов на плато сформировались вследствие выветривания горных пород. Плато входит в Печоро-Илычский заповедник.",
+    "latitude": 62.25702,
+    "longitude": 59.29637,
+    "tags": [],
+    "hints": [
+      "Это Северный Урал.",
+      "Ищи на востоке Республики Коми."
+    ],
+    "sourceUrl": "https://www.pechora-reserve.ru/",
+    "image": "assets/images/041.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D0%BD%D1%8C%D0%BF%D1%83%D0%BF%D1%83%D0%BD%D1%91%D1%80_2023.jpg",
+    "imageAuthor": "Syktyvkaretz",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": 42,
+    "name": "Плато Путорана, озеро Лама",
+    "city": "Норильск",
+    "region": "Красноярский край",
+    "category": "nature",
+    "difficulty": "hard",
+    "description": "Глубокие озёра и каньоны рассекают лавовое плато. Озеро Лама лежит у его западной окраины, недалеко от Норильска.",
+    "latitude": 69.50273,
+    "longitude": 91.08079,
+    "tags": [
+      "siberia"
+    ],
+    "hints": [
+      "Ищи за Полярным кругом.",
+      "Озеро находится к востоку от Норильска."
+    ],
+    "sourceUrl": "https://whc.unesco.org/en/list/1234/",
+    "image": "assets/images/042.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Putorana._Lama_lake..jpg",
+    "imageAuthor": "Vitaly Repin",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "id": 43,
+    "name": "Остров Врангеля",
+    "city": "Остров Врангеля",
+    "region": "Чукотский автономный округ",
+    "category": "nature",
+    "difficulty": "hard",
+    "description": "Арктический остров лежит между Восточно-Сибирским и Чукотским морями. Заповедная территория известна высокой плотностью берлог белого медведя.",
+    "latitude": 71.23285,
+    "longitude": 179.4042,
+    "tags": [],
+    "hints": [
+      "Остров находится в Северном Ледовитом океане.",
+      "Ищи к северу от материковой Чукотки."
+    ],
+    "sourceUrl": "https://whc.unesco.org/en/list/1023/",
+    "image": "assets/images/043.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B8%D0%B7%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%87%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D0%BD%D0%B0%D0%B4_%D0%A1%D0%BE%D0%BC%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%BC%D0%B8_%D0%B3%D0%BE%D1%80%D0%B0%D0%BC%D0%B8.jpg",
+    "imageAuthor": "Анастасия Игоревна Петухова",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": 44,
+    "name": "Озеро Убсу-Нур",
+    "city": "Эрзинский кожуун",
+    "region": "Республика Тыва",
+    "category": "nature",
+    "difficulty": "hard",
+    "description": "Солёное озеро занимает самую низкую часть Убсунурской котловины. Всемирное наследие в этой котловине охраняют Россия и Монголия.",
+    "latitude": 50.33778,
+    "longitude": 92.68731,
+    "tags": [
+      "siberia"
+    ],
+    "hints": [
+      "Озеро лежит в бессточной котловине.",
+      "Ищи у границы Тывы и Монголии."
+    ],
+    "sourceUrl": "https://whc.unesco.org/en/list/769/",
+    "image": "assets/images/044.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Uvs_n%C3%BAr.JPG",
+    "imageAuthor": "Jan Sysel",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+    "id": 45,
+    "name": "Арка Стеллера",
+    "city": "Остров Беринга",
+    "region": "Камчатский край",
+    "category": "nature",
+    "difficulty": "hard",
+    "description": "Базальтовый останец на юго-западном берегу острова Беринга носит имя натуралиста Георга Стеллера, участника экспедиции Витуса Беринга. Арка находится на Командорских островах.",
+    "latitude": 54.940057,
+    "longitude": 166.204163,
+    "tags": [],
+    "hints": [
+      "Ищи в акватории Берингова моря.",
+      "Архипелаг расположен к востоку от Камчатки."
+    ],
+    "sourceUrl": "https://www.topkam.ru/attractions/special_places/arka_stellera.html",
+    "image": "assets/images/045.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:%D0%90%D1%80%D0%BA%D0%B0_%D0%A1%D1%82%D0%B5%D0%BB%D0%BB%D0%B5%D1%80%D0%B0.JPG",
+    "imageAuthor": "Чуян Галина Николаевна",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": 46,
+    "name": "Нило-Столобенская пустынь",
+    "city": "Светлица",
+    "region": "Тверская область",
+    "category": "culture",
+    "difficulty": "medium",
+    "description": "Монастырь вырос на острове Столобном, где жил преподобный Нил. Фотография начала XX века показывает ансамбль до преобразований советского периода.",
+    "latitude": 57.23692,
+    "longitude": 33.0643,
+    "tags": [
+      "archive"
+    ],
+    "hints": [
+      "Место находится на Верхней Волге.",
+      "Монастырь стоит на острове озера Селигер."
+    ],
+    "sourceUrl": "https://tvereparhia.ru/",
+    "image": "assets/images/046.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Prokudin-Gorskii-09-edit2.jpg",
+    "imageAuthor": "Sergei Prokudin-Gorskii",
+    "imageLicense": "Public domain",
+    "imageLicenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "id": 47,
+    "name": "Ипатьевский монастырь",
+    "city": "Кострома",
+    "region": "Костромская область",
+    "category": "culture",
+    "difficulty": "medium",
+    "description": "В монастыре в 1613 году Михаила Романова призвали на царство. Фотографии Прокудина-Горского сохраняют вид ансамбля начала XX века.",
+    "latitude": 57.77716,
+    "longitude": 40.89233,
+    "tags": [
+      "archive"
+    ],
+    "hints": [
+      "Монастырь находится в одном из городов Золотого кольца.",
+      "Поблизости река Кострома впадает в Волгу."
+    ],
+    "sourceUrl": "https://ipatievsky-monastery.ru/",
+    "image": "assets/images/047.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Gorskii_04444u.jpg",
+    "imageAuthor": "Sergei Prokudin-Gorskii",
+    "imageLicense": "Public domain",
+    "imageLicenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "id": 48,
+    "name": "Троицкий монастырь на архивном снимке",
+    "city": "Тюмень",
+    "region": "Тюменская область",
+    "category": "cities",
+    "difficulty": "medium",
+    "description": "Тюмень заложили на Туре в 1586 году. Снимок Прокудина-Горского показывает ансамбль Троицкого монастыря в Тюмени в начале XX века.",
+    "latitude": 57.169891,
+    "longitude": 65.512956,
+    "tags": [
+      "archive",
+      "siberia"
+    ],
+    "hints": [
+      "Город стоит на Туре.",
+      "Один из первых русских городов Сибири."
+    ],
+    "sourceUrl": "https://old.tonb.ru/activities_and_events/detail.php?ELEMENT_ID=30311&SECTION_ID=323",
+    "image": "assets/images/048.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Trinity_Monastery_in_Tiumen_(Prokudin-Gorskii).png",
+    "imageAuthor": "Sergei Prokudin-Gorskii",
+    "imageLicense": "Public domain",
+    "imageLicenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "id": 49,
+    "name": "Пермь в начале XX века",
+    "city": "Пермь",
+    "region": "Пермский край",
+    "category": "cities",
+    "difficulty": "hard",
+    "description": "Пермь выросла у медеплавильного завода и стала губернским центром. Панорама показывает город на Каме в начале XX века.",
+    "latitude": 58.01515,
+    "longitude": 56.22844,
+    "tags": [
+      "archive"
+    ],
+    "hints": [
+      "Вода на снимке — Кама.",
+      "Город находится на западной стороне Урала."
+    ],
+    "sourceUrl": "https://www.prlib.ru/item/395622",
+    "image": "assets/images/049.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Sergei_Mikhailovich_Prokudin-Gorskii_-_City_of_Perm._General_view_(1910).jpg",
+    "imageAuthor": "Sergei Prokudin-Gorskii",
+    "imageLicense": "Public domain",
+    "imageLicenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "id": 50,
+    "name": "Старицкий Успенский монастырь",
+    "city": "Старица",
+    "region": "Тверская область",
+    "category": "culture",
+    "difficulty": "hard",
+    "description": "Панорама Старицы, снятая в 1910 году, показывает, как монастырский ансамбль вписан в речной ландшафт. Сам монастырь стоит на высоком берегу Волги.",
+    "latitude": 56.50703,
+    "longitude": 34.92349,
+    "tags": [
+      "archive"
+    ],
+    "hints": [
+      "Ищи в верховьях Волги.",
+      "Город расположен между Тверью и Ржевом."
+    ],
+    "sourceUrl": "https://www.prlib.ru/section/685735",
+    "image": "assets/images/050.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Staritsa_Prokudin-Gorsky.jpg",
+    "imageAuthor": "Серге́й Миха́йлович Проку́дин-Го́рский",
+    "imageLicense": "Public domain",
+    "imageLicenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  }
+]
