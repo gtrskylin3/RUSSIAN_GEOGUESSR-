@@ -1,5 +1,5 @@
-const MAP_CENTER = [61, 93];
-const MAP_BOUNDS = [[40, 23], [77, 190]];
+const MAP_CENTER = [62, 85];
+const MAP_ZOOM = 3;
 const marker = (name, label) => L.divIcon({
   className: `game-pin ${name}`,
   html: '<svg width="35" height="43" viewBox="0 0 35 43" aria-hidden="true"><path d="M17.5 2a15 15 0 0 1 15 15c0 11-15 24-15 24s-15-13-15-24a15 15 0 0 1 15-15Z"/><circle cx="17.5" cy="17" r="5"/></svg>',
@@ -22,7 +22,8 @@ export class GuessMap {
     this.onGuess = onGuess;
     this.onStatus = onStatus;
     this.map = L.map(container, {
-      center: MAP_CENTER, zoom: 3, minZoom: 2, maxZoom: 18, zoomSnap: 0.25,
+      center: MAP_CENTER, zoom: MAP_ZOOM, minZoom: 2, maxZoom: 18, zoomSnap: 0.5, zoomDelta: 1,
+      wheelPxPerZoomLevel: 25, wheelDebounceTime: 20, keyboardPanDelta: 160,
       maxBounds: [[-83, -185], [83, 370]], maxBoundsViscosity: 0.8,
     });
     this.layer = L.layerGroup().addTo(this.map);
@@ -94,7 +95,7 @@ export class GuessMap {
 
   recenter() {
     this.map.invalidateSize();
-    this.map.fitBounds(MAP_BOUNDS, { padding: [12, 12], animate: false });
+    this.map.setView(MAP_CENTER, MAP_ZOOM, { animate: false });
   }
 
   reveal(result) {
