@@ -9,9 +9,12 @@ export const DIFFICULTIES = {
 
 export function eligibleLocations(locations, mode, difficulty) {
   const levels = { easy: ['easy'], medium: ['medium', 'easy'], hard: ['hard', 'medium', 'easy'] };
-  const themed = ['siberia', 'archive', 'peoples'].includes(mode);
-  const matching = locations.filter((place) => mode === 'mixed' ||
-    place.category === mode || (themed && place.tags.includes(mode)));
+  const themed = ['siberia', 'archive', 'peoples', 'academy'].includes(mode);
+  const matching = locations.filter((place) => {
+    if (mode === 'academy') return place.tags.includes('academy');
+    if (place.tags.includes('academy')) return false;
+    return mode === 'mixed' || place.category === mode || (themed && place.tags.includes(mode));
+  });
   const preferred = matching.filter((place) => place.difficulty === difficulty);
   if (!themed || preferred.length >= ROUND_COUNT) return preferred;
   const expanded = matching.filter((place) => levels[difficulty].includes(place.difficulty));
@@ -71,7 +74,7 @@ export class Game {
     const distance = this.guess ? distanceKm(this.guess, answer) : null;
     const result = {
       place, answer, distance, guess: this.guess, timedOut,
-      points: distance === null ? 0 : pointsFor(distance, this.hintsUsed),
+      points: distance === null ? 0 : pointsFor(distance, this.hintsUsed, this.mode),
       hintsUsed: this.hintsUsed,
     };
     this.results.push(result);

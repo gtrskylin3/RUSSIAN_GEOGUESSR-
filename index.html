@@ -44,6 +44,7 @@
       <nav class="site-nav" id="site-nav" aria-label="Основное меню">
         <a href="#home" data-nav="home">Главная</a>
         <a href="#settings" data-nav="game">Играть</a>
+        <a href="#tournament" data-nav="tournament">Турнир</a>
         <a href="#atlas" data-nav="atlas">Энциклопедия</a>
         <a href="#about" data-nav="about">О проекте</a>
       </nav>
@@ -61,6 +62,7 @@
           <p>Узнавайте Россию по реальным фотографиям. Отмечайте места на карте, набирайте очки и открывайте их историю.</p>
           <div class="hero-actions">
             <a class="button primary" href="#settings"><svg><use href="#i-play"/></svg> Начать игру</a>
+            <a class="button secondary" href="#tournament"><svg><use href="#i-trophy"/></svg> Турнир</a>
             <a class="button secondary" href="#rules"><svg><use href="#i-info"/></svg> Как играть</a>
           </div>
         </div>
@@ -68,7 +70,7 @@
       </div>
       <div class="home-stats" aria-label="Об игре">
         <div><span class="stat-icon"><svg><use href="#i-map"/></svg></span><span><strong>5</strong><small>раундов за игру</small></span></div>
-        <div><span class="stat-icon"><svg><use href="#i-pin"/></svg></span><span><strong id="location-count">50</strong><small>реальных мест</small></span></div>
+        <div><span class="stat-icon"><svg><use href="#i-pin"/></svg></span><span><strong id="location-count">57</strong><small>реальных мест</small></span></div>
         <div><span class="stat-icon"><svg><use href="#i-trophy"/></svg></span><span><strong>25 000</strong><small>очков максимум</small></span></div>
       </div>
       <section class="home-section" aria-labelledby="categories-title">
@@ -116,7 +118,7 @@
           </div>
         </div>
         <div class="panel map-panel">
-          <div class="panel-head"><svg><use href="#i-map"/></svg><h2>Карта</h2><button type="button" class="icon-button" id="reset-map" aria-label="Вернуться к карте России"><svg><use href="#i-compass"/></svg></button></div>
+          <div class="panel-head"><svg><use href="#i-map"/></svg><h2>Карта</h2><button type="button" class="icon-button" id="reset-map" aria-label="Вернуться к исходному масштабу"><svg><use href="#i-compass"/></svg></button><button type="button" class="icon-button" id="expand-map" aria-label="Расширить карту" aria-pressed="false"><svg><use href="#i-expand"/></svg></button></div>
           <div class="map-frame"><div id="map" role="region" aria-label="Игровая карта. Клавиши со стрелками перемещают карту, Enter ставит метку в центре."></div><span class="map-crosshair" aria-hidden="true"></span></div>
           <div class="map-bottom"><p id="map-help" aria-live="polite">Поставьте метку на карте.</p><button class="button primary compact" type="button" id="submit-guess" disabled><svg><use href="#i-check"/></svg> Подтвердить</button></div>
         </div>
@@ -125,6 +127,46 @@
         <div><p class="eyebrow" id="result-category"></p><h2 id="result-title"></h2><p class="place-region" id="result-region"></p><p id="result-description"></p><div class="source-row"><a id="result-source" target="_blank" rel="noopener">Источник справки</a><a id="result-photo-source" target="_blank" rel="noopener">Права на фото</a></div></div>
         <div class="result-action"><div class="result-stats"><div><span>Расстояние</span><strong id="result-distance"></strong></div><div><span>Очки за раунд</span><strong id="result-points"></strong></div></div><p id="result-status"></p><button id="next-round" class="button primary" type="button">Следующий раунд</button></div>
       </article>
+    </section>
+
+    <section id="tournament" class="inner-screen" data-screen hidden aria-labelledby="tournament-title">
+      <div class="section-head"><div><div class="eyebrow"><svg><use href="#i-trophy"/></svg> Соревнование</div><h1 id="tournament-title">Турнир</h1><p id="tournament-subtitle">Три раунда · 45 секунд на ответ · до 15 000 очков</p></div></div>
+      <p id="tournament-status" role="status" class="tournament-status" hidden></p>
+      <div id="tournament-entry" class="tournament-entry">
+        <form id="tournament-create" class="panel tournament-card">
+          <h2>Создать комнату</h2><p>Выберите категорию и покажите QR-код участникам.</p>
+          <fieldset class="tournament-modes"><legend>Категория</legend>
+            <label class="option"><span><strong>Города России</strong><small>Улицы, площади и архитектура</small></span><input type="radio" name="mode" value="cities" checked></label>
+            <label class="option"><span><strong>Значимые исторические места</strong><small>Крепости, памятники и наследие</small></span><input type="radio" name="mode" value="culture"></label>
+            <label class="option"><span><strong>Сибирь</strong><small>Города и природа Сибири</small></span><input type="radio" name="mode" value="siberia"></label>
+            <label class="option"><span><strong>Академгородок НСК</strong><small>Кампус и знакомые места</small></span><input type="radio" name="mode" value="academy"></label>
+          </fieldset>
+          <button class="button primary" type="submit">Создать турнир</button>
+        </form>
+        <form id="tournament-join" class="panel tournament-card">
+          <h2>Войти в турнир</h2><p>Отсканируйте QR-код или введите код комнаты.</p>
+          <label for="room-code">Код комнаты</label><input id="room-code" name="code" maxlength="6" minlength="6" pattern="[A-Za-z2-9]{6}" placeholder="AB123C" required autocomplete="off" autocapitalize="characters">
+          <label for="player-name">Игровой ник</label><input id="player-name" name="name" maxlength="24" placeholder="Ваш ник" required autocomplete="off">
+          <button class="button primary" type="submit">Подключиться</button>
+          <a href="#tournament" id="tournament-other-room" class="join-link" hidden>Создать свою комнату</a>
+        </form>
+      </div>
+      <div id="tournament-room" hidden>
+        <div class="tournament-room-top"><span class="room-code">Комната <strong id="active-room-code"></strong></span><span id="tournament-mode-label"></span><span id="tournament-player-count"></span><button class="button secondary compact" id="tournament-leave" type="button">Выйти</button></div>
+        <div id="tournament-lobby" class="tournament-entry">
+          <div id="tournament-invite" class="panel tournament-card" hidden><h2>Вход по QR-коду</h2><img id="tournament-qr" alt="QR-код входа в комнату"><label for="tournament-base">Адрес для участников</label><input type="url" id="tournament-base"><a id="tournament-join-link" class="join-link" target="_blank" rel="noopener">Ссылка для участников</a><p>Телефоны должны иметь доступ к адресу сервера. Участник вводит только ник.</p><button id="tournament-start" class="button primary" disabled type="button">Начать турнир</button></div>
+          <div class="panel tournament-card"><h2>Участники</h2><p id="tournament-lobby-message">Ожидаем начала турнира.</p><ul id="tournament-roster" class="tournament-roster"></ul></div>
+        </div>
+        <div id="tournament-play" hidden>
+          <div class="game-top"><div><h2 id="tournament-round">Раунд 1 / 3</h2><div class="round-progress" id="tournament-progress" aria-hidden="true"></div></div><div class="game-metrics"><div class="metric" id="tournament-timer-box"><span><small>Время</small><strong id="tournament-timer" role="timer">0:45</strong></span></div><div class="metric"><span><small>Ответили</small><strong id="tournament-answered">0 / 0</strong></span></div></div></div>
+          <div class="play-grid" id="tournament-play-grid">
+            <div class="panel photo-panel"><div class="panel-head"><svg><use href="#i-camera"/></svg><h2>Фотография</h2></div><div class="photo-frame"><img id="tournament-photo" alt="Фотография загадочной локации"></div></div>
+            <div class="panel map-panel" id="tournament-map-panel"><div class="panel-head"><svg><use href="#i-map"/></svg><h2>Карта</h2><button type="button" id="tournament-reset-map" class="icon-button" aria-label="Вернуться к исходному масштабу"><svg><use href="#i-compass"/></svg></button><button type="button" id="tournament-expand-map" class="icon-button" aria-label="Расширить карту" aria-pressed="false"><svg><use href="#i-expand"/></svg></button></div><div class="map-frame"><div id="tournament-map" class="guess-map" role="region" aria-label="Карта турнира"></div><span class="map-crosshair" aria-hidden="true"></span></div><div class="map-bottom"><p id="tournament-map-help" aria-live="polite">Поставьте метку и подтвердите ответ.</p><button id="tournament-submit" type="button" class="button primary compact" disabled>Подтвердить</button></div></div>
+          </div>
+          <article id="tournament-result" class="panel tournament-card tournament-result" hidden><h2 id="tournament-place"></h2><p id="tournament-description"></p><p id="tournament-personal-score"></p><p class="source-row"><a id="tournament-photo-credit" target="_blank" rel="noopener"></a><a id="tournament-fact" target="_blank" rel="noopener">Источник справки</a></p><button id="tournament-next" class="button primary" hidden type="button">Следующий раунд</button></article>
+          <div id="tournament-standings" class="panel table-panel"><table><caption id="tournament-table-title">Таблица лидеров</caption><thead><tr><th>Место</th><th>Игрок</th><th>1</th><th>2</th><th>3</th><th>Итого</th></tr></thead><tbody id="tournament-leaders"></tbody></table></div>
+        </div>
+      </div>
     </section>
 
     <section id="summary" class="inner-screen" data-screen hidden aria-labelledby="summary-title">

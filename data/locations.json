@@ -1140,5 +1140,169 @@
     "imageAuthor": "Серге́й Миха́йлович Проку́дин-Го́рский",
     "imageLicense": "Public domain",
     "imageLicenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "id": 51,
+    "name": "Дом учёных СО РАН",
+    "city": "Новосибирск",
+    "region": "Новосибирская область",
+    "category": "culture",
+    "difficulty": "easy",
+    "description": "В Доме учёных проходят выставки, концерты и встречи научного сообщества.",
+    "latitude": 54.835825,
+    "longitude": 83.101236,
+    "tags": [
+      "academy"
+    ],
+    "hints": [
+      "Это культурный центр Академгородка.",
+      "Ищите на Морском проспекте."
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/Category:House_of_Scientists_(Akademgorodok)",
+    "image": "assets/images/051.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Akademgorodok_House_of_Scientists.jpg",
+    "imageAuthor": "Дмитрий Лебедев",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+    "id": 52,
+    "name": "Новосибирский государственный университет",
+    "city": "Новосибирск",
+    "region": "Новосибирская область",
+    "category": "cities",
+    "difficulty": "easy",
+    "description": "НГУ основан в 1959 году. На фотографии — новый корпус университета.",
+    "latitude": 54.8429,
+    "longitude": 83.097,
+    "tags": [
+      "academy"
+    ],
+    "hints": [
+      "Это университет Академгородка.",
+      "Главная улица кампуса — Пирогова."
+    ],
+    "sourceUrl": "https://www.nsu.ru/",
+    "image": "assets/images/052.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Novosibirsk_State_University.jpg",
+    "imageAuthor": "Sakayama341",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "id": 53,
+    "name": "Памятник лабораторной мыши",
+    "city": "Новосибирск",
+    "region": "Новосибирская область",
+    "category": "culture",
+    "difficulty": "medium",
+    "description": "Памятник установлен возле Института цитологии и генетики в 2013 году в честь роли лабораторных животных в науке.",
+    "latitude": 54.84904,
+    "longitude": 83.10602,
+    "tags": [
+      "academy"
+    ],
+    "hints": [
+      "Ищите научный институт.",
+      "Место находится на проспекте Академика Лаврентьева."
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Monument_to_the_laboratory_mouse",
+    "image": "assets/images/053.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Monument_to_lab_mouse-4.JPG",
+    "imageAuthor": "Irina Gelbukh",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+    "id": 54,
+    "name": "Академпарк, первая очередь",
+    "city": "Новосибирск",
+    "region": "Новосибирская область",
+    "category": "cities",
+    "difficulty": "medium",
+    "description": "На снимке 2011 года запечатлена первая очередь технопарка Академгородка.",
+    "latitude": 54.857908,
+    "longitude": 83.111603,
+    "tags": [
+      "academy"
+    ],
+    "hints": [
+      "Это площадка технологических компаний.",
+      "Ищите район улицы Николаева."
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/Category:Novosibirsk_Technopark",
+    "image": "assets/images/054.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Novosibirsk_technopark_1st_stage.jpg",
+    "imageAuthor": "Eto shorcy",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+    "id": 55,
+    "name": "Улица Ляпунова",
+    "city": "Новосибирск",
+    "region": "Новосибирская область",
+    "category": "cities",
+    "difficulty": "hard",
+    "description": "Улица Ляпунова в Академгородке. Игровая точка соответствует месту съёмки фотографии 2025 года.",
+    "latitude": 54.843391,
+    "longitude": 83.095988,
+    "tags": [
+      "academy"
+    ],
+    "hints": [
+      "Это верхняя зона Академгородка.",
+      "Улица находится рядом с НГУ."
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/Category:Lyapunov_Street,_Novosibirsk",
+    "image": "assets/images/055.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Novosibirsk_20250826_082037.jpg",
+    "imageAuthor": "Bogdanov-62",
+    "imageLicense": "CC BY 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": 56,
+    "name": "Центральная часть Хабаровска",
+    "city": "Хабаровск",
+    "region": "Хабаровский край",
+    "category": "cities",
+    "difficulty": "medium",
+    "description": "Снимок городской улицы Хабаровска сделан в 2005 году. Искомая точка — место съёмки.",
+    "latitude": 48.47312,
+    "longitude": 135.05828,
+    "tags": [],
+    "hints": [
+      "Город расположен на Дальнем Востоке.",
+      "Рядом протекает Амур."
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khabarowsk.jpg",
+    "image": "assets/images/056.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Khabarowsk.jpg",
+    "imageAuthor": "Kanadier",
+    "imageLicense": "Public domain",
+    "imageLicenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "id": 57,
+    "name": "Церковь Спаса на Городу",
+    "city": "Ярославль",
+    "region": "Ярославская область",
+    "category": "culture",
+    "difficulty": "medium",
+    "description": "Церковь Спаса на Городу находится у Которосльной набережной в Ярославле и входит в число памятников культурного наследия.",
+    "latitude": 57.622264,
+    "longitude": 39.896228,
+    "tags": [],
+    "hints": [
+      "Ищите один из городов Золотого кольца.",
+      "Город стоит на слиянии Волги и Которосли."
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%B5%D1%80%D0%BA%D0%BE%D0%B2%D1%8C_%D0%A1%D0%BF%D0%B0%D1%81%D0%B0_%D0%BD%D0%B0_%D0%93%D0%BE%D1%80%D0%BE%D0%B4%D1%83,_%D0%AF%D1%80%D0%BE%D1%81%D0%BB%D0%B0%D0%B2%D0%BB%D1%8C.jpg",
+    "image": "assets/images/057.webp",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%B5%D1%80%D0%BA%D0%BE%D0%B2%D1%8C_%D0%A1%D0%BF%D0%B0%D1%81%D0%B0_%D0%BD%D0%B0_%D0%93%D0%BE%D1%80%D0%BE%D0%B4%D1%83%2C_%D0%AF%D1%80%D0%BE%D1%81%D0%BB%D0%B0%D0%B2%D0%BB%D1%8C.jpg",
+    "imageAuthor": "Kemal KOZBAEV",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 ]
