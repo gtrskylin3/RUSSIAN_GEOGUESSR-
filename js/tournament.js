@@ -17,18 +17,25 @@ let config;
 let lastRound = 0;
 let lastPhase = '';
 let requestedCode = '';
+let lastLeaders = '';
+let lastRoster = '';
+let pollFailures = 0;
+let pollController;
+let lastSecond = null;
+let actionVersion = 0;
 
 function status(message = '') {
   $('tournament-status').textContent = message;
   $('tournament-status').hidden = !message;
 }
 
-async function request(path, method = 'GET', payload, token = session?.token) {
+async function request(path, method = 'GET', payload, token = session?.token, signal) {
   const response = await fetch(API + path, {
     method,
     headers: { ...(token ? { Authorization: `Bearer ${token}` } : {}), ...(payload ? { 'Content-Type': 'application/json' } : {}) },
     ...(payload ? { body: JSON.stringify(payload) } : {}),
     cache: 'no-store',
+    signal,
   });
   const data = await response.json().catch(() => null);
   if (!response.ok || !data) throw new Error(data?.error || 'Турнирный сервер недоступен. Запустите server.py.');
@@ -56,6 +63,12 @@ function entry() {
 export function leaveTournamentScreen() {
   generation++;
   clearTimeout(poll);
+  pollController?.abort();
+  pollController = null;
+  pollFailures = 0;
+  lastLeaders = '';
+  lastRoster = '';
+  lastSecond = null;
   clearInterval(timer);
   state = null;
   lastRound = 0;
@@ -73,24 +86,35 @@ export function openTournament(code) {
   if (requested) $('room-code').value = requested;
   if (session?.code && (!requested || session.code === requested)) {
     refresh(generation);
-    timer = setInterval(updateTimer, 150);
+    timer = setInterval(updateTimer, 250);
   }
 }
 
 async function refresh(epoch) {
   if (epoch !== generation || !session) return;
+  const version = actionVersion;
+  const controller = new AbortController();
+  pollController = controller;
+  const timeout = setTimeout(() => controller.abort(), 8000);
   try {
-    const result = await request(`/rooms/${session.code}`);
-    if (epoch !== generation || busy) return;
+    const result = await request(`/rooms/${session.code}`, 'GET', undefined, session.token, controller.signal);
+    if (epoch === generation) pollFailures = 0;
+    if (epoch !== generation || busy || version !== actionVersion) return;
     if (state && result.serverTime < state.serverTime) return;
     render(result);
     status();
   } catch (error) {
     if (epoch !== generation) return;
-    status(error.message);
+    pollFailures++;
+    status(error.name === 'AbortError' ? 'Сервер не ответил. Повторяем подключение.' : error.message);
     if (!state) entry();
   } finally {
-    if (epoch === generation && session) poll = setTimeout(() => refresh(epoch), 1000);
+    clearTimeout(timeout);
+    if (pollController === controller) pollController = null;
+    if (epoch === generation && session && state?.phase !== 'finished') {
+      const delay = pollFailures ? Math.min(12000, 1500 * 2 ** Math.min(pollFailures, 3)) : document.hidden ? 4000 : state?.phase === 'guess' ? 1200 : 2000;
+      poll = setTimeout(() => refresh(epoch), delay + Math.random() * 350);
+    }
   }
 }
 
@@ -103,6 +127,7 @@ function connect(value) {
 async function run(action) {
   if (busy) return;
   busy = true;
+  actionVersion++;
   const epoch = generation;
   try { status(); await action(epoch); }
   catch (error) { if (epoch === generation) status(error.message); }
@@ -120,6 +145,8 @@ function syncControls() {
 function updateTimer() {
   if (!state || state.phase !== 'guess') return;
   const remaining = Math.max(0, Math.ceil((state.deadline - Date.now() - clockOffset) / 1000));
+  if (remaining === lastSecond) return;
+  lastSecond = remaining;
   $('tournament-timer').textContent = `0:${String(remaining).padStart(2, '0')}`;
   $('tournament-timer-box').classList.toggle('urgent', remaining <= 10);
   if (!remaining && !state.submitted && state.role === 'player') $('tournament-map-help').textContent = 'Время вышло. Ожидаем результаты.';
@@ -127,6 +154,9 @@ function updateTimer() {
 }
 
 function renderLeaderboard() {
+  const key = JSON.stringify([state.self, state.leaderboard]);
+  if (key === lastLeaders) return;
+  lastLeaders = key;
   const body = $('tournament-leaders');
   body.replaceChildren(...state.leaderboard.map((player) => {
     const row = document.createElement('tr');
@@ -179,6 +209,11 @@ function render(next) {
   const roundChanged = next.round !== lastRound;
   const phaseChanged = next.phase !== lastPhase;
   state = next;
+  if (roundChanged || phaseChanged) lastSecond = null;
+  if (next.phase === 'finished') {
+    clearTimeout(poll);
+    clearInterval(timer);
+  }
   clockOffset = state.serverTime - Date.now();
   const host = state.role === 'host';
   const lobby = state.phase === 'lobby';
@@ -195,9 +230,13 @@ function render(next) {
   if (lobby) {
     $('tournament-lobby-message').textContent = host ? 'Начните, когда все подключатся.' : 'Ведущий скоро начнёт игру.';
     $('tournament-invite').hidden = !host;
-    $('tournament-roster').replaceChildren(...state.leaderboard.map(({ name }) => {
-      const li = document.createElement('li'); li.textContent = name; return li;
-    }));
+    const roster = JSON.stringify(state.leaderboard.map(({ name }) => name));
+    if (roster !== lastRoster) {
+      lastRoster = roster;
+      $('tournament-roster').replaceChildren(...state.leaderboard.map(({ name }) => {
+        const li = document.createElement('li'); li.textContent = name; return li;
+      }));
+    }
     if (host && (phaseChanged || !$('tournament-base').value)) {
       if (!config) request('/config').then((value) => {
         config = value;
