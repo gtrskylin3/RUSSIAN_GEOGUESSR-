@@ -57,7 +57,9 @@ export class GuessMap {
           }),
           }).addTo(this.map);
         }
-      }).catch(() => this.onStatus('Резервная карта недоступна.'));
+      }).catch(() => {
+        if (this.tileWarning) this.onStatus('Резервная карта недоступна.');
+      });
     };
     const tilePane = this.map.createPane('gameTiles');
     tilePane.style.zIndex = '250';
@@ -74,6 +76,8 @@ export class GuessMap {
       this.tileWarning = true;
       this.onStatus(this.region === REGIONS.academy ? 'Детальная карта недоступна. Проверьте интернет.' : 'Часть карты недоступна. Можно играть по резервному контуру.');
     });
+    // Render the local outline immediately even if the external tile server stalls.
+    loadFallback();
     this.map.on('click', (event) => this.select(event.latlng));
     container.addEventListener('keydown', (event) => {
       if (event.key === 'Enter' && event.target === container) {
