@@ -252,6 +252,11 @@ def lan_ip():
         return '127.0.0.1'
 
 
+class GameHTTPServer(ThreadingHTTPServer):
+    # Simultaneous round starts can burst well beyond the stdlib's default queue.
+    request_queue_size = 128
+
+
 class Handler(SimpleHTTPRequestHandler):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, directory=str(ROOT), **kwargs)
@@ -266,6 +271,10 @@ class Handler(SimpleHTTPRequestHandler):
         self.wfile.write(content)
 
     def send_json(self, value, status=200):
+        if 'serverTime' in value:
+            # Keep serverTime as the snapshot version; expose timing separately.
+            value = {**value, 'serverReceivedTime': self.request_received_ms,
+                     'serverSentTime': now_ms()}
         self.send_bytes(json.dumps(value, ensure_ascii=False).encode(), 'application/json; charset=utf-8', status)
 
     def token(self):
@@ -311,6 +320,7 @@ class Handler(SimpleHTTPRequestHandler):
         raise GameError('Метод не поддерживается.', 405)
 
     def handle_api(self, method):
+        self.request_received_ms = now_ms()
         try:
             self.api(method)
         except GameError as error:
@@ -355,7 +365,7 @@ def main():
     args = parser.parse_args()
     args.db.parent.mkdir(parents=True, exist_ok=True)
     catalog = json.loads((ROOT / 'data/locations.json').read_text(encoding='utf-8'))
-    server = ThreadingHTTPServer((args.bind, args.port), Handler)
+    server = GameHTTPServer((args.bind, args.port), Handler)
     server.tournament = Tournament(args.db, catalog)
     server.public_url = args.public_url or f'http://{lan_ip()}:{server.server_port}'
     print(f'ГеоРоссия: http://127.0.0.1:{server.server_port}\nАдрес для участников: {server.public_url}', flush=True)
